@@ -1,0 +1,40 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+frontend/dist/
+backend/dist/
+coverage/
+
+# Environment / secrets
+.env
+*.env
+backend/.env
+frontend/.env
+config.txt
+*.key
+*.pem
+*.pfx
+*.crt
+*.cert
+*.p12
+*.kdbx
+
+# Logs
+logs/
+*.log
+logs/**/*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
